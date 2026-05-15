@@ -1,0 +1,7 @@
+{"timestamp": "00:48:40.633", "elapsed_s": 6, "frame": 364, "type": "asteroid_shot"}
+{"timestamp": "00:48:40.633", "elapsed_s": 6, "frame": 364, "type": "asteroid_split"}
+{"timestamp": "00:48:40.716", "elapsed_s": 6, "frame": 369, "type": "asteroid_shot"}
+{"timestamp": "00:48:40.716", "elapsed_s": 6, "frame": 369, "type": "asteroid_split"}
+{"timestamp": "00:48:40.903", "elapsed_s": 6, "frame": 380, "type": "asteroid_shot"}
+{"timestamp": "00:48:40.903", "elapsed_s": 6, "frame": 380, "type": "asteroid_split"}
+{"timestamp": "00:48:41.657", "elapsed_s": 7, "frame": 425, "type": "player_hit", "message": "Player collided with an asteroid!"}
